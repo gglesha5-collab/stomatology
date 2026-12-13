@@ -1,0 +1,17 @@
+[
+  {"type":"click","selector":"#burger"},
+  {"type":"assert","selector":"#burger","property":"aria-expanded","equals":"true"},
+  {"type":"click","selector":"#burger"},
+  {"type":"assert","selector":"#burger","property":"aria-expanded","equals":"false"},
+  {"type":"click","selector":".price-tab[data-cat=viniry]"},
+  {"type":"assert","selector":".price-tab[data-cat=viniry]","property":"class","equals":"price-tab active"},
+  {"type":"click","selector":"#bookForm button[type=submit]"},
+  {"type":"assert","selector":"#fName","property":"aria-invalid","equals":"true"},
+  {"type":"fill","selector":"#fName","value":"Ирина"},
+  {"type":"fill","selector":"#fPhone","value":"+7 (916) 123-45-67"},
+  {"type":"fill","selector":"#fDir","value":"viniry"},
+  {"type":"click","selector":"#bookForm button[type=submit]"},
+  {"type":"assert","selector":"#bookSuccess","property":"class","equals":"success show"},
+  {"type":"fill","selector":"#baRange1","value":"70"},
+  {"type":"assert","selector":"#baRange1","property":"value","equals":"70"}
+]
